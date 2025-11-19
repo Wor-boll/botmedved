@@ -1,0 +1,706 @@
+{
+  "745734278": {
+    "id": 745734278,
+    "bot_id": 11,
+    "nick": "Black Mamba",
+    "role": "Player",
+    "balance": 0,
+    "lvl": 2,
+    "xp0": 1,
+    "xp1": 25,
+    "car": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "lvl": 0
+    },
+    "work": {
+      "id": 4,
+      "name": "Велокурьер",
+      "pay": 125,
+      "rCarLvl": 1
+    },
+    "timer": {
+      "bonus": 1762047956692,
+      "work": 1761928637620,
+      "mining": 1763587197189,
+      "grab": 1762120571293,
+      "deposit": 1763587197188
+    },
+    "joinedAt": "2025-10-24T10:30:34.729Z",
+    "business": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "pay": 0
+    },
+    "pc": {
+      "id": 3,
+      "name": "Intel Core i3 & GTX 750TI",
+      "price": 1500,
+      "pay": 7,
+      "activemining": true,
+      "balance": 177
+    },
+    "bank": {
+      "balance": 157,
+      "deposit": 19064
+    }
+  },
+  "1069888711": {
+    "id": 1069888711,
+    "bot_id": 3,
+    "nick": "Wοr-boll",
+    "role": "Player",
+    "balance": 0,
+    "lvl": 4,
+    "xp0": 38,
+    "xp1": 55,
+    "work": {
+      "id": 9,
+      "name": "Таксист",
+      "pay": 260,
+      "rCarLvl": 3
+    },
+    "timer": {
+      "bonus": 1763594554499,
+      "work": 1763565740377,
+      "mining": 1763587197189,
+      "grab": 1763539938782,
+      "deposit": 1763589237433,
+      "business": 1763587197189
+    },
+    "joinedAt": "2025-10-22T07:49:54.871Z",
+    "car": {
+      "id": 7,
+      "name": "Лада Гранта(Такси)",
+      "price": 7500,
+      "lvl": 4,
+      "img": "./images/cars/гранта.jpg"
+    },
+    "business": {
+      "id": 1,
+      "name": "Бордель <Тайландский сюрприз>",
+      "price": 10000,
+      "pay": 75,
+      "oneowner": 0,
+      "balance": 525,
+      "img": "./images/businesses/бордель.png"
+    },
+    "pc": {
+      "id": 11,
+      "name": "Intel Core i9 & RTX 5090",
+      "price": 37500,
+      "pay": 65,
+      "activemining": true,
+      "balance": 416
+    },
+    "bank": {
+      "balance": 0,
+      "deposit": 36959
+    }
+  },
+  "1350310891": {
+    "id": 1350310891,
+    "bot_id": 2,
+    "nick": "Wor-boll",
+    "role": "Creator",
+    "balance": 0,
+    "lvl": 6,
+    "xp0": 22,
+    "xp1": 85,
+    "work": {
+      "id": 14,
+      "name": "Частный извозчик",
+      "pay": 500,
+      "rCarLvl": 4
+    },
+    "timer": {
+      "bonus": 1763600022797,
+      "work": 1763591445402,
+      "business": 1763587197189,
+      "mining": 1763587197189,
+      "grab": 1763589649701,
+      "deposit": 1763589659951
+    },
+    "joinedAt": "2025-10-22T07:49:43.136Z",
+    "car": {
+      "id": 8,
+      "name": "Говновоз",
+      "price": 12500,
+      "lvl": 5,
+      "img": "./images/cars/говновоз.jpg"
+    },
+    "business": {
+      "id": 8,
+      "name": "PCShop <Золотой бомж>",
+      "price": 190000,
+      "pay": 2500,
+      "oneowner": 1,
+      "balance": 2500,
+      "img": "./images/businesses/PCShop.png"
+    },
+    "pc": {
+      "id": 11,
+      "name": "Intel Core i9 & RTX 5090",
+      "price": 37500,
+      "pay": 65,
+      "activemining": true,
+      "balance": 0
+    },
+    "bank": {
+      "balance": 0,
+      "deposit": 86599
+    },
+    "heal": 1
+  },
+  "1927738586": {
+    "id": 1927738586,
+    "bot_id": 9,
+    "nick": "(-ω)ｷﾗﾘ",
+    "role": "Player",
+    "balance": 0,
+    "lvl": 1,
+    "xp0": 0,
+    "xp1": 10,
+    "work": {
+      "id": 0,
+      "name": "Безработный",
+      "pay": 5
+    },
+    "timer": {
+      "bonus": 0,
+      "work": 0
+    },
+    "joinedAt": "2025-10-23T16:25:32.380Z"
+  },
+  "7574784414": {
+    "id": 7574784414,
+    "bot_id": 1,
+    "nick": "Wоr-boll",
+    "role": "Player",
+    "balance": 0,
+    "lvl": 5,
+    "xp0": 32,
+    "xp1": 70,
+    "work": {
+      "id": 11,
+      "name": "Премиум-таксист",
+      "pay": 375,
+      "rCarLvl": 4
+    },
+    "timer": {
+      "bonus": 1763599967212,
+      "work": 1763591466826,
+      "mining": 1763587197189,
+      "business": 1763587197189,
+      "grab": 1763589663755,
+      "deposit": 1763589684070
+    },
+    "joinedAt": "2025-10-22T07:49:43.135Z",
+    "car": {
+      "id": 7,
+      "name": "Лада Гранта(Такси)",
+      "price": 7500,
+      "lvl": 4,
+      "img": "./images/cars/гранта.jpg"
+    },
+    "businesses": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "pay": 0
+    },
+    "business": {
+      "id": 6,
+      "name": "Спермбанк",
+      "price": 100000,
+      "pay": 1500,
+      "oneowner": 0,
+      "balance": 0,
+      "img": "./images/businesses/Спермбанк.png"
+    },
+    "pc": {
+      "id": 11,
+      "name": "Intel Core i9 & RTX 5090",
+      "price": 37500,
+      "pay": 65,
+      "activemining": true,
+      "balance": 0
+    },
+    "bank": {
+      "balance": 0,
+      "deposit": 81787
+    }
+  },
+  "5222780613": {
+    "id": 5222780613,
+    "bot_id": 4,
+    "nick": "ꤕ𐌗ᱞᱛ𐌽ꤕ𐌽ተ",
+    "role": "Player",
+    "balance": 403,
+    "lvl": 3,
+    "xp0": 33,
+    "xp1": 40,
+    "work": {
+      "id": 6,
+      "name": "Заряженный Курьер",
+      "pay": 200,
+      "rCarLvl": 2
+    },
+    "timer": {
+      "bonus": 1763599442960,
+      "work": 1763540041047,
+      "mining": 1763587197189,
+      "grab": 1763538230705,
+      "deposit": 1763587197188
+    },
+    "joinedAt": "2025-10-22T07:52:16.639Z",
+    "car": {
+      "id": 3,
+      "name": "Мопед",
+      "price": 1500,
+      "lvl": 2
+    },
+    "business": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "pay": 0
+    },
+    "pc": {
+      "id": 8,
+      "name": "Intel Core i7 & RTX 3090",
+      "price": 15000,
+      "pay": 33,
+      "activemining": true,
+      "balance": 990
+    },
+    "bank": {
+      "balance": 0,
+      "deposit": 18503
+    },
+    "heal": 0
+  },
+  "5846188466": {
+    "id": 5846188466,
+    "bot_id": 8,
+    "nick": "sandman",
+    "role": "Player",
+    "balance": 0,
+    "lvl": 3,
+    "xp0": 31,
+    "xp1": 40,
+    "work": {
+      "id": 6,
+      "name": "Заряженный Курьер",
+      "pay": 200,
+      "rCarLvl": 2
+    },
+    "timer": {
+      "bonus": 1763508907450,
+      "work": 1763591462784,
+      "grab": 1763589876659,
+      "mining": 1763589752622
+    },
+    "joinedAt": "2025-10-22T11:27:29.205Z",
+    "car": {
+      "id": 3,
+      "name": "Мопед",
+      "price": 1500,
+      "lvl": 2,
+      "img": "./images/cars/мопедик.jpg"
+    },
+    "business": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "pay": 0
+    },
+    "pc": {
+      "id": 10,
+      "name": "Intel Core i9 & RTX 5070",
+      "price": 25000,
+      "pay": 50,
+      "activemining": true,
+      "balance": 0
+    },
+    "bank": {
+      "balance": 1551,
+      "deposit": 0
+    }
+  },
+  "5964721068": {
+    "id": 5964721068,
+    "bot_id": 10,
+    "nick": "emelya//YA#ДаЯВамЧоЕмеля",
+    "role": "Player",
+    "balance": 0,
+    "lvl": 1,
+    "xp0": 0,
+    "xp1": 10,
+    "work": {
+      "id": 0,
+      "name": "Безработный",
+      "pay": 5
+    },
+    "timer": {
+      "bonus": 0,
+      "work": 0
+    },
+    "joinedAt": "2025-10-23T16:37:56.572Z",
+    "car": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "lvl": 0
+    },
+    "pc": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "pay": 0,
+      "balance": 0,
+      "activemining": false
+    },
+    "business": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "oneowner": 0,
+      "pay": 0
+    },
+    "bank": {
+      "balance": 0,
+      "deposit": 0
+    }
+  },
+  "6803669168": {
+    "id": 6803669168,
+    "bot_id": 12,
+    "nick": "Osetino",
+    "role": "Player",
+    "balance": 105,
+    "lvl": 1,
+    "xp0": 2,
+    "xp1": 10,
+    "car": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "lvl": 0
+    },
+    "work": {
+      "id": 0,
+      "name": "Безработный",
+      "pay": 5
+    },
+    "timer": {
+      "bonus": 1761403201950,
+      "work": 1761406706438
+    },
+    "joinedAt": "2025-10-24T20:29:25.570Z",
+    "businesses": {
+      "id": 0,
+      "name": "Нету",
+      "cost": 0,
+      "pay": 0
+    },
+    "business": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "pay": 0
+    }
+  },
+  "8369947274": {
+    "id": 8369947274,
+    "bot_id": 13,
+    "nick": "Wоr-bоll",
+    "role": "Player",
+    "balance": 0,
+    "lvl": 2,
+    "xp0": 19,
+    "xp1": 25,
+    "car": {
+      "id": 2,
+      "name": "Велосипед",
+      "price": 1000,
+      "lvl": 1,
+      "img": "./images/cars/bike.jpg"
+    },
+    "work": {
+      "id": 4,
+      "name": "Велокурьер",
+      "pay": 125,
+      "rCarLvl": 1
+    },
+    "pc": {
+      "id": 10,
+      "name": "Intel Core i9 & RTX 5070",
+      "price": 25000,
+      "pay": 50,
+      "activemining": true,
+      "balance": 0
+    },
+    "business": {
+      "id": 1,
+      "name": "Бордель <Тайландский сюрприз>",
+      "price": 10000,
+      "pay": 75,
+      "oneowner": 0,
+      "balance": 0,
+      "img": "./images/businesses/бордель.png"
+    },
+    "timer": {
+      "bonus": 1763601210338,
+      "work": 1763591530368,
+      "business": 1763587197189,
+      "mining": 1763587197189,
+      "deposit": 1763589743763,
+      "grab": 1763589725009
+    },
+    "joinedAt": "2025-10-28T07:13:43.622Z",
+    "bank": {
+      "balance": 0,
+      "deposit": 11731
+    }
+  },
+  "8073415115": {
+    "id": 8073415115,
+    "bot_id": 14,
+    "nick": "...",
+    "role": "Player",
+    "balance": 70,
+    "lvl": 1,
+    "xp0": 8,
+    "xp1": 10,
+    "car": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "lvl": 0
+    },
+    "work": {
+      "id": 2,
+      "name": "Пеший курьер",
+      "pay": 70
+    },
+    "pc": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "pay": 0,
+      "balance": 0,
+      "activemining": false
+    },
+    "business": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "oneowner": 0,
+      "pay": 0
+    },
+    "timer": {
+      "bonus": 1763085891185,
+      "work": 1763206276012,
+      "business": 0,
+      "mining": 0,
+      "grab": 1763204472622
+    },
+    "joinedAt": "2025-10-28T07:16:20.708Z",
+    "bank": {
+      "balance": 0,
+      "deposit": 0
+    }
+  },
+  "8061085057": {
+    "id": 8061085057,
+    "bot_id": 15,
+    "nick": "Вадим",
+    "role": "Player",
+    "balance": 0,
+    "lvl": 1,
+    "xp0": 9,
+    "xp1": 10,
+    "car": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "lvl": 0
+    },
+    "work": {
+      "id": 2,
+      "name": "Пеший курьер",
+      "pay": 70
+    },
+    "pc": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "pay": 0,
+      "balance": 0,
+      "activemining": false
+    },
+    "business": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "oneowner": 0,
+      "pay": 0
+    },
+    "timer": {
+      "bonus": 1763625586352,
+      "work": 1763566183120,
+      "business": 0,
+      "mining": 0,
+      "grab": 1763564380695
+    },
+    "joinedAt": "2025-10-28T07:27:50.404Z",
+    "bank": {
+      "balance": 0,
+      "deposit": 0
+    }
+  },
+  "8286093973": {
+    "id": 8286093973,
+    "bot_id": 16,
+    "nick": "........",
+    "role": "Player",
+    "balance": 0,
+    "lvl": 1,
+    "xp0": 1,
+    "xp1": 10,
+    "car": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "lvl": 0
+    },
+    "work": {
+      "id": 2,
+      "name": "Пеший курьер",
+      "pay": 70
+    },
+    "pc": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "pay": 0,
+      "balance": 0,
+      "activemining": false
+    },
+    "business": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "oneowner": 0,
+      "pay": 0
+    },
+    "timer": {
+      "bonus": 1761701482310,
+      "work": 1761642090856,
+      "business": 0,
+      "mining": 0
+    },
+    "joinedAt": "2025-10-28T07:31:05.229Z"
+  },
+  "6842926241": {
+    "id": 6842926241,
+    "bot_id": 17,
+    "nick": "Wor-boll",
+    "role": "Player",
+    "balance": 436,
+    "lvl": 1,
+    "xp0": 4,
+    "xp1": 10,
+    "car": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "lvl": 0
+    },
+    "work": {
+      "id": 2,
+      "name": "Пеший курьер",
+      "pay": 70
+    },
+    "pc": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "pay": 0,
+      "balance": 0,
+      "activemining": false
+    },
+    "business": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "oneowner": 0,
+      "pay": 0
+    },
+    "bank": {
+      "balance": 0,
+      "deposit": 0
+    },
+    "timer": {
+      "bonus": 1763280845538,
+      "work": 1763241823664,
+      "business": 0,
+      "mining": 0,
+      "grab": 1763240022123,
+      "deposit": 0
+    },
+    "joinedAt": "2025-11-12T17:46:56.545Z"
+  },
+  "8492316287": {
+    "id": 8492316287,
+    "bot_id": 18,
+    "nick": "Wor-boII",
+    "role": "Player",
+    "balance": 760,
+    "lvl": 1,
+    "xp0": 0,
+    "xp1": 10,
+    "car": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "lvl": 0
+    },
+    "work": {
+      "id": 2,
+      "name": "Пеший курьер",
+      "pay": 70
+    },
+    "pc": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "pay": 0,
+      "balance": 0,
+      "activemining": false
+    },
+    "business": {
+      "id": 0,
+      "name": "Нету",
+      "price": 0,
+      "oneowner": 0,
+      "pay": 0
+    },
+    "bank": {
+      "balance": 0,
+      "deposit": 0
+    },
+    "timer": {
+      "bonus": 1763280812634,
+      "work": 1763241837615,
+      "business": 0,
+      "mining": 0,
+      "grab": 1763240034137,
+      "deposit": 0
+    },
+    "joinedAt": "2025-11-12T17:47:03.489Z"
+  }
+}
